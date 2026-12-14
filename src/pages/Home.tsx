@@ -155,7 +155,7 @@ const Home = () => {
           </div>
         </div>
       </div>
-      <div>showcase2</div>
+      {/* <div>showcase2</div> */}
     </div>
   );
 };

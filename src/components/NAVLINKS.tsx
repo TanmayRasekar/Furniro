@@ -1,34 +1,34 @@
 export const NAVLINKS = [
   {
     label: "Home",
-    href: "/",
+    to: "/home",
   },
   {
     label: "Shop",
-    href: "/shop",
+    to: "/shop",
   },
   {
     label: "About",
-    href: "/about",
+    to: "/about",
   },
   {
     label: "Contact",
-    href: "/contact_us",
+    to: "/contact_us",
   },
 ];
 
 export const Help =[
   {
     label: "Payment Options",
-    href: "/payment_options",
+    to: "/payment_options",
   },
   {
     label: "Returns",
-    href: "/returns",
+    to: "/returns",
   },
   {
     label: "Privacy policies",
-    href: "/privacy_policies",
+    to: "/privacy_policies",
   }
 
 ]

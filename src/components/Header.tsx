@@ -1,3 +1,5 @@
+import {Link} from "react-router";
+
 import styles from "./Header.module.css";
 import logo from "../assets/logo.png";
 import search from "../assets/search.png";
@@ -11,16 +13,19 @@ const Header = () => {
     <nav className={styles.outercontainer}>
       <div className={styles.innerContainer}>
         <div className={styles.logoContainer}>
-          <a href="/home">
+          {/* <a href="/home">
             <img src={logo} alt="logo"/>
-          </a>
+          </a> */}
+          <Link to="/home">
+            <img src={logo} alt="logo"/>
+          </Link>
         </div>
         <div>
           <div className={styles.navlinks}>
             {NAVLINKS.map((link, index) => (
-              <a key={index} href={link.href} >
+              <Link key={index} to={link.to}>
                 {link.label}
-              </a>
+              </Link>
             ))}
           </div>
         </div>

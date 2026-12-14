@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import styles from "./Footer.module.css";
 import Funiro from "../assets/Funiro..png";
 import { NAVLINKS, Help } from "./NAVLINKS";
@@ -11,9 +12,12 @@ const Footer = () => {
             
               <div className={styles.leftdiv}>
                 <div className={styles.logocontainer}>
-                  <a href="/home">
+                  {/* <a href="/home">
                     <img src={Funiro} alt="Logo" />
-                  </a>
+                  </a> */}
+                  <Link to="/home">
+                    <img src={Funiro} alt="Logo" />
+                  </Link>
                 </div>
                 <div className={styles.address}>
                   <p>400 University Drive Suite 200 Coral<br /> Gables,<br /> FL 33134 USA</p>
@@ -26,9 +30,9 @@ const Footer = () => {
                   </div>
                   <div className={styles.navlinks}>
                   {NAVLINKS.map((link, index) => (
-                    <a key={index} href={link.href} className={styles.navLink}>
+                    <Link key={index} to={link.to} className={styles.navLink}>
                       {link.label}
-                    </a>
+                    </Link>
                   ))}
                   </div>
                 </div>
@@ -36,9 +40,9 @@ const Footer = () => {
                   <div style={{fontFamily: "poppins, sans-serif", fontSize: "18px", fontWeight: "500", color: "#9f9f9f"}}>Help</div>
                   <div className={styles.navlinks}> 
                     {Help.map((link, index) => (
-                    <a key={index} href={link.href} className={styles.navLink}>
+                    <Link key={index} to={link.to} className={styles.navLink}>
                       {link.label}
-                    </a>
+                    </Link>
                     ))}
                   </div>
                 </div>
